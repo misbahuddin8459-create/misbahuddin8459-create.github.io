@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://misbahuddin8459-create.github.io/sitemap.xml

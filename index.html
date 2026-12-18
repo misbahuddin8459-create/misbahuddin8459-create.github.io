@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohammad Misbahuddin | AI &amp; ML Projects &amp; GitHub</title>
+  <meta name="description" content="Mohammad Misbahuddin — AI &amp; Machine Learning engineering student at TGPCET Nagpur, India building Python AI agents, local Hinglish voice assistants, computer vision apps, and full-stack AI tools.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://misbahuddin8459-create.github.io/">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Mohammad Misbahuddin | AI &amp; ML Projects &amp; GitHub">
+  <meta property="og:description" content="AI &amp; Machine Learning engineering student at TGPCET Nagpur building Python AI agents, local voice assistants, and computer vision applications.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://misbahuddin8459-create.github.io/">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mohammad Misbahuddin",
+    "url": "https://misbahuddin8459-create.github.io/",
+    "sameAs": [
+      "https://github.com/misbahuddin8459-create"
+    ],
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "TGPCET Nagpur"
+    },
+    "jobTitle": "AI & Machine Learning Engineering Student",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Nagpur",
+      "addressRegion": "Maharashtra",
+      "addressCountry": "IN"
+    },
+    "knowsAbout": [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "AI Agents",
+      "Python",
+      "FastAPI",
+      "Ollama",
+      "Local LLMs",
+      "Speech-to-Text",
+      "Text-to-Speech",
+      "Computer Vision",
+      "n8n",
+      "Firebase AI Logic",
+      "Next.js",
+      "TypeScript"
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --surface: #121722;
+      --surface-hover: #171e2c;
+      --border: #232c3d;
+      --text: #eef2f7;
+      --muted: #9aa7bd;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 3rem 1.25rem 4rem;
+    }
+
+    header.hero {
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 2.5rem;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.9rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      line-height: 1.15;
+      margin: 0 0 0.75rem;
+      letter-spacing: -0.02em;
+    }
+
+    .lead {
+      font-size: 1.075rem;
+      color: var(--muted);
+      max-width: 68ch;
+      margin: 0 0 1.4rem;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.6rem 1.05rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:hover {
+      background: var(--surface-hover);
+      border-color: var(--accent);
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #07111c;
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background: #67cefa;
+      border-color: #67cefa;
+    }
+
+    section {
+      margin-bottom: 2.75rem;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      margin: 0 0 1rem;
+      letter-spacing: -0.01em;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .tags li {
+      font-size: 0.875rem;
+      padding: 0.35rem 0.7rem;
+      border-radius: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 1.15rem 1.2rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    .card h3 {
+      margin: 0 0 0.45rem;
+      font-size: 1.1rem;
+    }
+
+    .card p {
+      margin: 0 0 0.9rem;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .card-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .highlights {
+      list-style: disc;
+      padding-left: 1.25rem;
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .highlights li + li {
+      margin-top: 0.5rem;
+    }
+
+    .highlights strong {
+      color: var(--text);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 1.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <span class="eyebrow">AI &amp; ML Engineering &middot; Nagpur, India</span>
+      <h1>Mohammad Misbahuddin</h1>
+      <p class="lead">
+        AI &amp; Machine Learning engineering student (Direct Second Year at
+        <strong>Tulsiramji Gaikwad-Patil College (TGPCET), Nagpur</strong>) building
+        Python AI agents, local voice assistants, and computer vision applications.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/misbahuddin8459-create" rel="me">
+          GitHub Profile (@misbahuddin8459-create)
+        </a>
+        <a class="btn" href="https://github.com/misbahuddin8459-create/My_ai_agent">
+          Featured: My_ai_agent
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <section aria-labelledby="stack-heading">
+        <h2 id="stack-heading">Core Technologies</h2>
+        <ul class="tags">
+          <li>Python</li>
+          <li>FastAPI</li>
+          <li>Ollama (Local LLMs)</li>
+          <li>Speech-to-Text (ASR)</li>
+          <li>Piper TTS</li>
+          <li>Computer Vision</li>
+          <li>n8n</li>
+          <li>Firebase AI Logic</li>
+          <li>Next.js &amp; TypeScript</li>
+          <li>Prisma &amp; PostgreSQL</li>
+          <li>Three.js &amp; GSAP</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Open-Source Repositories</h2>
+        <div class="grid">
+          <article class="card">
+            <div>
+              <h3><a href="https://github.com/misbahuddin8459-create/My_ai_agent">My_ai_agent</a></h3>
+              <p>
+                Local Hinglish &amp; Hindi AI voice assistant for Windows powered by Ollama (qwen2.5:3b),
+                FastAPI IndicConformer ASR, Piper TTS, and tool-calling bridges for Windows apps,
+                web search, weather, WhatsApp, email, and Discord.
+              </p>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/misbahuddin8459-create/My_ai_agent">GitHub Repository</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <h3><a href="https://github.com/misbahuddin8459-create/Heartlens">Heartlens</a></h3>
+              <p>
+                Privacy-first relationship clarity web application using Firebase AI Logic Hybrid Inference
+                (on-device Gemini Nano with cloud fallback), Cloud Firestore, Firebase Auth, Remote Config,
+                and App Check. Built for #BuildHybridAI 2026 on Devpost.
+              </p>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/misbahuddin8459-create/Heartlens">GitHub Repository</a>
+              <a href="https://heartlens-a2333.web.app/">Live Demo</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <h3><a href="https://github.com/misbahuddin8459-create/agent-trio-planner">agent-trio-planner</a></h3>
+              <p>
+                Multi-agent AI event planner built with Next.js, TypeScript, Tailwind CSS, and the Google GenAI SDK
+                featuring a sequential Mastermind, Workhorse, and Devil's Advocate pipeline.
+              </p>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/misbahuddin8459-create/agent-trio-planner">GitHub Repository</a>
+              <a href="https://agent-trio-planner-murex.vercel.app">Live Demo</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <h3><a href="https://github.com/misbahuddin8459-create/rankforge-ai">rankforge-ai</a></h3>
+              <p>
+                Website and GitHub repository evaluator built with Next.js, TypeScript, Vitest, Three.js,
+                Lenis, and GSAP with 6-pillar scoring and simulated code-patch uplift.
+              </p>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/misbahuddin8459-create/rankforge-ai">GitHub Repository</a>
+              <a href="https://rankforge-ai-two.vercel.app">Live Demo</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <h3><a href="https://github.com/misbahuddin8459-create/connect-through-blood">connect-through-blood</a></h3>
+              <p>
+                Full-stack voluntary blood donation and emergency blood request matching platform built with
+                Next.js, TypeScript, Prisma, PostgreSQL, and Tailwind CSS.
+              </p>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/misbahuddin8459-create/connect-through-blood">GitHub Repository</a>
+              <a href="https://connect-through-blood-six.vercel.app">Live Demo</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <h3><a href="https://github.com/misbahuddin8459-create/scrolly-resume">scrolly-resume</a></h3>
+              <p>
+                Interactive 3D kinetic scrollytelling resume built with Vite, Three.js, Lenis, and GSAP ScrollTrigger.
+              </p>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/misbahuddin8459-create/scrolly-resume">GitHub Repository</a>
+              <a href="https://scrolly-resume.vercel.app">Live Demo</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <h3><a href="https://github.com/misbahuddin8459-create/Style-web">Style-web</a></h3>
+              <p>
+                VORTEX STUDIO zero-bundler architectural scrollytelling landing page built with HTML5, CSS3,
+                JavaScript, Three.js, Lenis, and GSAP ScrollTrigger.
+              </p>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/misbahuddin8459-create/Style-web">GitHub Repository</a>
+              <a href="https://styleweb-six.vercel.app">Live Demo</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="highlights-heading">
+        <h2 id="highlights-heading">Hackathons &amp; Certifications</h2>
+        <ul class="highlights">
+          <li><strong>HeartLens (#BuildHybridAI 2026, Devpost):</strong> Hybrid on-device and cloud AI relationship clarity tool using Firebase AI Logic.</li>
+          <li><strong>Teammate Finder (BuildSetu 2026 Hackathon):</strong> Hackathon teammate matching and discovery project.</li>
+          <li><strong>SWAYAM-NPTEL Certification:</strong> 8-week course in <em>Programming, Data Structures And Algorithms Using Python</em>.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <span>Mohammad Misbahuddin &middot; TGPCET Nagpur, Maharashtra, India</span>
+      <a href="https://github.com/misbahuddin8459-create" rel="me">github.com/misbahuddin8459-create</a>
+    </footer>
+  </div>
+</body>
+</html>
